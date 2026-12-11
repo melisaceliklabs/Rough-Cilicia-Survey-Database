@@ -90,8 +90,8 @@ Related by `finds.site_id → sites.id` (foreign key `fk_site`).
 - **PostgreSQL 17** + **PostGIS** — spatial database engine
 - **uuid-ossp** — UUID primary keys in the normalized layer
 - **EPSG:4326** (WGS 84) — coordinate reference system
-- **QGIS** — visualization, categorized symbology, buffer analysis
-- **OpenStreetMap** — basemap
+- **QGIS** — visualization, categorized symbology
+- **OpenTopoMap** — basemap
 
 ---
 
@@ -142,7 +142,7 @@ SELECT * FROM cilicia.find_subjects_within_radius(32.5, 36.1, 5.0);
 SELECT * FROM cilicia.v_subjects_by_class;
 ```
 
-More examples live in [`queries/examples.sql`](queries/examples.sql).
+
 
 ---
 
